@@ -1,0 +1,10 @@
+# MySQL connection settings for csv-to-mysql-safe.
+# Copy to a private file and pass via --config.
+
+host: localhost
+port: 3306
+user: root
+password: YOUR_PASSWORD_HERE
+database: ecommerce
+charset: utf8mb4
+local_infile: true

@@ -1,0 +1,15 @@
+# Override auto-detected column dtypes for csv-to-mysql-safe.
+# Map column_name (as it appears in the CSV header, case-sensitive) -> pandas dtype.
+#
+# Supported values:
+#   string       - keep as string
+#   int64        - integer (uses pandas Int64, supports NA)
+#   float64      - floating point
+#   numeric      - auto: int64 if all whole, else float64
+#   datetime64[ns] - parse with format="mixed", errors="coerce"
+#   <other>      - passed to Series.astype() (e.g. "boolean", "category")
+
+InvoiceDate: datetime64[ns]
+UnitPrice: float64
+Quantity: int64
+CustomerID: string
